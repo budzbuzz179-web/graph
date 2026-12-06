@@ -1,0 +1,1553 @@
+{
+ "duration": 146.44,
+ "places": [
+  {
+   "t": 0.0,
+   "place": "room"
+  },
+  {
+   "t": 27.18,
+   "place": "suburb"
+  },
+  {
+   "t": 63.24,
+   "place": "snow"
+  },
+  {
+   "t": 64.32,
+   "place": "suburb"
+  },
+  {
+   "t": 68.74,
+   "place": "snow"
+  },
+  {
+   "t": 72.8,
+   "place": "suburb"
+  },
+  {
+   "t": 76.06,
+   "place": "snow"
+  },
+  {
+   "t": 83.26,
+   "place": "suburb"
+  },
+  {
+   "t": 86.78,
+   "place": "snow"
+  },
+  {
+   "t": 93.92,
+   "place": "suburb"
+  },
+  {
+   "t": 95.98,
+   "place": "snow"
+  },
+  {
+   "t": 123.36,
+   "place": "suburb"
+  },
+  {
+   "t": 139.74,
+   "place": "snow"
+  }
+ ],
+ "events": [
+  {
+   "t": 0.0,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 1.39,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S002"
+  },
+  {
+   "t": 2.32,
+   "kind": "ding",
+   "db": 0,
+   "why": "heads"
+  },
+  {
+   "t": 2.47,
+   "kind": "sparkle",
+   "db": -10,
+   "why": "Milo waves"
+  },
+  {
+   "t": 4.75,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S005"
+  },
+  {
+   "t": 5.12,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 6.1,
+   "kind": "boing",
+   "db": -10,
+   "why": "burger up"
+  },
+  {
+   "t": 6.45,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S007"
+  },
+  {
+   "t": 6.88,
+   "kind": "buzzer",
+   "db": -2,
+   "why": "tails"
+  },
+  {
+   "t": 7.67,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S008"
+  },
+  {
+   "t": 8.38,
+   "kind": "trombone",
+   "db": -10,
+   "why": "sad dad"
+  },
+  {
+   "t": 8.54,
+   "kind": "thud",
+   "db": -8,
+   "why": "burger down"
+  },
+  {
+   "t": 9.13,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S009"
+  },
+  {
+   "t": 9.5,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 10.83,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S010"
+  },
+  {
+   "t": 10.84,
+   "kind": "pop",
+   "db": -4,
+   "why": "cut transient"
+  },
+  {
+   "t": 11.26,
+   "kind": "buzzer",
+   "db": -2,
+   "why": "tails"
+  },
+  {
+   "t": 11.56,
+   "kind": "creak",
+   "db": -8,
+   "why": "mom straightens"
+  },
+  {
+   "t": 12.03,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S011"
+  },
+  {
+   "t": 13.1,
+   "kind": "cricket",
+   "db": -12,
+   "why": "awkward"
+  },
+  {
+   "t": 13.89,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S012"
+  },
+  {
+   "t": 14.2,
+   "kind": "newsjingle",
+   "db": -4,
+   "why": "TV on"
+  },
+  {
+   "t": 15.36,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to news"
+  },
+  {
+   "t": 15.59,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S013"
+  },
+  {
+   "t": 17.19,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S014"
+  },
+  {
+   "t": 18.07,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S015"
+  },
+  {
+   "t": 19.89,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S016"
+  },
+  {
+   "t": 19.92,
+   "kind": "fanfare",
+   "db": -8,
+   "why": "forever"
+  },
+  {
+   "t": 20.77,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S017"
+  },
+  {
+   "t": 21.64,
+   "kind": "ticktock",
+   "db": -10,
+   "why": "until sunset"
+  },
+  {
+   "t": 22.48,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to home"
+  },
+  {
+   "t": 22.71,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S018"
+  },
+  {
+   "t": 22.72,
+   "kind": "pop",
+   "db": -4,
+   "why": "cut transient"
+  },
+  {
+   "t": 22.74,
+   "kind": "gasp",
+   "db": -8,
+   "why": "Milo gasps"
+  },
+  {
+   "t": 24.39,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S020"
+  },
+  {
+   "t": 24.62,
+   "kind": "buzzer",
+   "db": -12,
+   "why": "the buzzer he hates"
+  },
+  {
+   "t": 26.22,
+   "kind": "stab",
+   "db": -6,
+   "why": "That coin is mine"
+  },
+  {
+   "t": 26.92,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to street"
+  },
+  {
+   "t": 27.15,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S021"
+  },
+  {
+   "t": 27.16,
+   "kind": "pop",
+   "db": -4,
+   "why": "cut transient"
+  },
+  {
+   "t": 28.49,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S022"
+  },
+  {
+   "t": 28.52,
+   "kind": "scratch",
+   "db": -6,
+   "why": "record scratch: Brick"
+  },
+  {
+   "t": 29.29,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S023"
+  },
+  {
+   "t": 29.32,
+   "kind": "bling",
+   "db": -8,
+   "why": "luckiest"
+  },
+  {
+   "t": 31.05,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S024"
+  },
+  {
+   "t": 31.42,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 32.01,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S025"
+  },
+  {
+   "t": 32.54,
+   "kind": "ding",
+   "db": 0,
+   "why": "heads"
+  },
+  {
+   "t": 33.12,
+   "kind": "whoosh",
+   "db": 0,
+   "why": "ZOOM"
+  },
+  {
+   "t": 33.17,
+   "kind": "run",
+   "db": -8,
+   "why": "Brick runs"
+  },
+  {
+   "t": 34.03,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S027"
+  },
+  {
+   "t": 34.28,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 34.87,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S028"
+  },
+  {
+   "t": 34.88,
+   "kind": "pop",
+   "db": -4,
+   "why": "cut transient"
+  },
+  {
+   "t": 35.3,
+   "kind": "buzzer",
+   "db": -2,
+   "why": "tails"
+  },
+  {
+   "t": 36.12,
+   "kind": "stampede",
+   "db": -2,
+   "why": "stampede"
+  },
+  {
+   "t": 37.15,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S030"
+  },
+  {
+   "t": 38.09,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S031"
+  },
+  {
+   "t": 38.52,
+   "kind": "jingle",
+   "db": -8,
+   "why": "truck jingle"
+  },
+  {
+   "t": 38.82,
+   "kind": "engine",
+   "db": -12,
+   "why": "truck rolls in"
+  },
+  {
+   "t": 39.99,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S032"
+  },
+  {
+   "t": 40.32,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 42.04,
+   "kind": "ding",
+   "db": 0,
+   "why": "heads"
+  },
+  {
+   "t": 42.34,
+   "kind": "engine",
+   "db": -10,
+   "why": "drives off"
+  },
+  {
+   "t": 42.71,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S034"
+  },
+  {
+   "t": 42.9,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 43.78,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S035"
+  },
+  {
+   "t": 44.36,
+   "kind": "ding",
+   "db": 0,
+   "why": "heads"
+  },
+  {
+   "t": 44.69,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S037"
+  },
+  {
+   "t": 44.72,
+   "kind": "boing",
+   "db": -4,
+   "why": "jump on"
+  },
+  {
+   "t": 45.22,
+   "kind": "whoosh",
+   "db": -2,
+   "why": "zoom past"
+  },
+  {
+   "t": 45.52,
+   "kind": "jingle",
+   "db": -12,
+   "why": "jingle passing"
+  },
+  {
+   "t": 46.83,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S038"
+  },
+  {
+   "t": 46.98,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 47.87,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S039"
+  },
+  {
+   "t": 48.4,
+   "kind": "buzzer",
+   "db": -2,
+   "why": "tails"
+  },
+  {
+   "t": 48.77,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S040"
+  },
+  {
+   "t": 48.8,
+   "kind": "raspberry",
+   "db": -4,
+   "why": "UGH"
+  },
+  {
+   "t": 49.63,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S041"
+  },
+  {
+   "t": 50.48,
+   "kind": "run",
+   "db": -10,
+   "why": "Brick keeps running"
+  },
+  {
+   "t": 50.94,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to base"
+  },
+  {
+   "t": 51.17,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S042"
+  },
+  {
+   "t": 51.56,
+   "kind": "clunk",
+   "db": -8,
+   "why": "truck stops"
+  },
+  {
+   "t": 52.36,
+   "kind": "boing",
+   "db": -10,
+   "why": "Milo hops off"
+  },
+  {
+   "t": 52.61,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S043"
+  },
+  {
+   "t": 52.64,
+   "kind": "growl",
+   "db": -4,
+   "why": "guard dog"
+  },
+  {
+   "t": 53.24,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 54.09,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S044"
+  },
+  {
+   "t": 54.52,
+   "kind": "buzzer",
+   "db": -2,
+   "why": "tails"
+  },
+  {
+   "t": 55.59,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S045"
+  },
+  {
+   "t": 56.08,
+   "kind": "whimper",
+   "db": -6,
+   "why": "sits"
+  },
+  {
+   "t": 56.91,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S046"
+  },
+  {
+   "t": 56.92,
+   "kind": "pop",
+   "db": -4,
+   "why": "cut transient"
+  },
+  {
+   "t": 56.94,
+   "kind": "ping",
+   "db": -8,
+   "why": "huh"
+  },
+  {
+   "t": 59.47,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S048"
+  },
+  {
+   "t": 60.96,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 62.11,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S050"
+  },
+  {
+   "t": 62.64,
+   "kind": "ding",
+   "db": 0,
+   "why": "heads"
+  },
+  {
+   "t": 62.98,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to slope"
+  },
+  {
+   "t": 63.04,
+   "kind": "clunk",
+   "db": -8,
+   "why": "sits on chair"
+  },
+  {
+   "t": 63.21,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S051"
+  },
+  {
+   "t": 63.24,
+   "kind": "whir",
+   "db": -6,
+   "why": "lift goes up"
+  },
+  {
+   "t": 64.06,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to base"
+  },
+  {
+   "t": 64.29,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S052"
+  },
+  {
+   "t": 65.32,
+   "kind": "panting",
+   "db": -6,
+   "why": "Brick pants"
+  },
+  {
+   "t": 66.07,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S053"
+  },
+  {
+   "t": 66.22,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 67.51,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S054"
+  },
+  {
+   "t": 68.04,
+   "kind": "ding",
+   "db": 0,
+   "why": "heads"
+  },
+  {
+   "t": 68.44,
+   "kind": "run",
+   "db": -10,
+   "why": "Brick to the trail"
+  },
+  {
+   "t": 68.48,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to slope"
+  },
+  {
+   "t": 68.71,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S055"
+  },
+  {
+   "t": 69.26,
+   "kind": "bleat",
+   "db": -6,
+   "why": "goat"
+  },
+  {
+   "t": 69.54,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 70.01,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S056"
+  },
+  {
+   "t": 70.83,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S057"
+  },
+  {
+   "t": 71.26,
+   "kind": "ding",
+   "db": 0,
+   "why": "heads"
+  },
+  {
+   "t": 72.02,
+   "kind": "bonk",
+   "db": 0,
+   "why": "BONK"
+  },
+  {
+   "t": 72.12,
+   "kind": "creak",
+   "db": -6,
+   "why": "chair swings"
+  },
+  {
+   "t": 72.54,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to base"
+  },
+  {
+   "t": 72.77,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S059"
+  },
+  {
+   "t": 73.7,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 74.13,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S060"
+  },
+  {
+   "t": 74.83,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S061"
+  },
+  {
+   "t": 75.26,
+   "kind": "buzzer",
+   "db": -2,
+   "why": "tails"
+  },
+  {
+   "t": 75.56,
+   "kind": "clunk",
+   "db": -2,
+   "why": "lift stops"
+  },
+  {
+   "t": 75.8,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to slope"
+  },
+  {
+   "t": 76.03,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S062"
+  },
+  {
+   "t": 77.39,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S063"
+  },
+  {
+   "t": 77.42,
+   "kind": "creak",
+   "db": -8,
+   "why": "stuck swinging"
+  },
+  {
+   "t": 78.67,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S064"
+  },
+  {
+   "t": 78.7,
+   "kind": "ticktock",
+   "db": -6,
+   "why": "sun going down"
+  },
+  {
+   "t": 79.99,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S065"
+  },
+  {
+   "t": 80.02,
+   "kind": "panting",
+   "db": -8,
+   "why": "Brick below"
+  },
+  {
+   "t": 82.02,
+   "kind": "heartbeat",
+   "db": -6,
+   "why": "closer"
+  },
+  {
+   "t": 82.41,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S067"
+  },
+  {
+   "t": 82.88,
+   "kind": "heartbeat",
+   "db": -4,
+   "why": "and closer"
+  },
+  {
+   "t": 83.0,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to base"
+  },
+  {
+   "t": 83.23,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S068"
+  },
+  {
+   "t": 84.62,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 85.71,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S069"
+  },
+  {
+   "t": 86.14,
+   "kind": "ding",
+   "db": 0,
+   "why": "heads"
+  },
+  {
+   "t": 86.34,
+   "kind": "whir",
+   "db": -4,
+   "why": "lift starts"
+  },
+  {
+   "t": 86.52,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to slope"
+  },
+  {
+   "t": 86.75,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S070"
+  },
+  {
+   "t": 86.78,
+   "kind": "boing",
+   "db": -8,
+   "why": "go"
+  },
+  {
+   "t": 87.44,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "go go go"
+  },
+  {
+   "t": 87.86,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to peak"
+  },
+  {
+   "t": 88.09,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S072"
+  },
+  {
+   "t": 89.37,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S073"
+  },
+  {
+   "t": 89.4,
+   "kind": "stab",
+   "db": -6,
+   "why": "same second"
+  },
+  {
+   "t": 90.87,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S074"
+  },
+  {
+   "t": 92.47,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S075"
+  },
+  {
+   "t": 92.5,
+   "kind": "sparkle",
+   "db": -4,
+   "why": "coin shines"
+  },
+  {
+   "t": 93.66,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to base"
+  },
+  {
+   "t": 93.89,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S076"
+  },
+  {
+   "t": 95.22,
+   "kind": "newsjingle",
+   "db": -10,
+   "why": "on TV"
+  },
+  {
+   "t": 95.72,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to peak"
+  },
+  {
+   "t": 95.95,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S077"
+  },
+  {
+   "t": 96.12,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 96.62,
+   "kind": "heartbeat",
+   "db": -4,
+   "why": "suspense"
+  },
+  {
+   "t": 96.77,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S078"
+  },
+  {
+   "t": 97.3,
+   "kind": "buzzer",
+   "db": -2,
+   "why": "tails"
+  },
+  {
+   "t": 97.35,
+   "kind": "scratch",
+   "db": -6,
+   "why": "record scratch"
+  },
+  {
+   "t": 98.05,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S079"
+  },
+  {
+   "t": 99.19,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S080"
+  },
+  {
+   "t": 99.22,
+   "kind": "trombone",
+   "db": -6,
+   "why": "NO"
+  },
+  {
+   "t": 99.89,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S081"
+  },
+  {
+   "t": 100.26,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 100.7,
+   "kind": "swish",
+   "db": -6,
+   "why": "Brick grabs"
+  },
+  {
+   "t": 100.87,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S082"
+  },
+  {
+   "t": 101.3,
+   "kind": "ding",
+   "db": 0,
+   "why": "heads"
+  },
+  {
+   "t": 101.95,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S083"
+  },
+  {
+   "t": 102.86,
+   "kind": "fanfare",
+   "db": -2,
+   "why": "heads forever baby"
+  },
+  {
+   "t": 102.96,
+   "kind": "cheer",
+   "db": -12,
+   "why": "TV crowd"
+  },
+  {
+   "t": 103.47,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S084"
+  },
+  {
+   "t": 104.79,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S085"
+  },
+  {
+   "t": 104.82,
+   "kind": "sparkle",
+   "db": -6,
+   "why": "gold glow"
+  },
+  {
+   "t": 105.48,
+   "kind": "boing",
+   "db": -8,
+   "why": "pops"
+  },
+  {
+   "t": 106.65,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S086"
+  },
+  {
+   "t": 106.92,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 107.81,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S087"
+  },
+  {
+   "t": 108.24,
+   "kind": "ding",
+   "db": 0,
+   "why": "heads"
+  },
+  {
+   "t": 108.85,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S088"
+  },
+  {
+   "t": 108.98,
+   "kind": "squeeze",
+   "db": -2,
+   "why": "HUG"
+  },
+  {
+   "t": 110.08,
+   "kind": "ooh",
+   "db": -10,
+   "why": "aww"
+  },
+  {
+   "t": 110.71,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S089"
+  },
+  {
+   "t": 110.74,
+   "kind": "scratch",
+   "db": -6,
+   "why": "why"
+  },
+  {
+   "t": 112.71,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S091"
+  },
+  {
+   "t": 113.38,
+   "kind": "cointoss",
+   "db": -3,
+   "why": "toss"
+  },
+  {
+   "t": 113.92,
+   "kind": "heartbeat",
+   "db": -6,
+   "why": "uh oh"
+  },
+  {
+   "t": 114.47,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S092"
+  },
+  {
+   "t": 114.5,
+   "kind": "stab",
+   "db": -6,
+   "why": "tumbling"
+  },
+  {
+   "t": 115.41,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S093"
+  },
+  {
+   "t": 115.84,
+   "kind": "ding",
+   "db": 0,
+   "why": "heads"
+  },
+  {
+   "t": 116.32,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to slope"
+  },
+  {
+   "t": 116.55,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S094"
+  },
+  {
+   "t": 116.64,
+   "kind": "whoosh",
+   "db": 0,
+   "why": "over the edge"
+  },
+  {
+   "t": 117.19,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S095"
+  },
+  {
+   "t": 117.82,
+   "kind": "bonk",
+   "db": 0,
+   "why": "BONK goat"
+  },
+  {
+   "t": 118.88,
+   "kind": "bleat",
+   "db": -4,
+   "why": "goat flies"
+  },
+  {
+   "t": 119.46,
+   "kind": "clang",
+   "db": 0,
+   "why": "CLANG"
+  },
+  {
+   "t": 121.37,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S097"
+  },
+  {
+   "t": 121.4,
+   "kind": "thud",
+   "db": -4,
+   "why": "tumble"
+  },
+  {
+   "t": 121.65,
+   "kind": "boing",
+   "db": -12,
+   "why": "tumble"
+  },
+  {
+   "t": 121.9,
+   "kind": "thud",
+   "db": -4,
+   "why": "tumble"
+  },
+  {
+   "t": 122.15,
+   "kind": "boing",
+   "db": -12,
+   "why": "tumble"
+  },
+  {
+   "t": 122.4,
+   "kind": "thud",
+   "db": -4,
+   "why": "tumble"
+  },
+  {
+   "t": 122.65,
+   "kind": "boing",
+   "db": -12,
+   "why": "tumble"
+  },
+  {
+   "t": 123.1,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to base"
+  },
+  {
+   "t": 123.33,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S099"
+  },
+  {
+   "t": 124.12,
+   "kind": "whoosh",
+   "db": -2,
+   "why": "incoming"
+  },
+  {
+   "t": 124.71,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S100"
+  },
+  {
+   "t": 125.72,
+   "kind": "gasp",
+   "db": -6,
+   "why": "town gasps"
+  },
+  {
+   "t": 126.48,
+   "kind": "crash",
+   "db": 2,
+   "why": "CRASH"
+  },
+  {
+   "t": 126.68,
+   "kind": "jingle",
+   "db": -10,
+   "why": "the truck tune glitches"
+  },
+  {
+   "t": 127.39,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S102"
+  },
+  {
+   "t": 127.42,
+   "kind": "boing",
+   "db": -6,
+   "why": "legs"
+  },
+  {
+   "t": 129.29,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S103"
+  },
+  {
+   "t": 129.84,
+   "kind": "sparkle",
+   "db": -4,
+   "why": "sprinkles"
+  },
+  {
+   "t": 130.69,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S104"
+  },
+  {
+   "t": 130.72,
+   "kind": "pop",
+   "db": -6,
+   "why": "Mom"
+  },
+  {
+   "t": 131.27,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S105"
+  },
+  {
+   "t": 131.3,
+   "kind": "pop",
+   "db": -6,
+   "why": "Dad"
+  },
+  {
+   "t": 131.99,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S106"
+  },
+  {
+   "t": 132.02,
+   "kind": "pop",
+   "db": -6,
+   "why": "mayor"
+  },
+  {
+   "t": 132.63,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S107"
+  },
+  {
+   "t": 132.66,
+   "kind": "pop",
+   "db": -6,
+   "why": "ice cream guy"
+  },
+  {
+   "t": 133.67,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S108"
+  },
+  {
+   "t": 134.36,
+   "kind": "whimper",
+   "db": -8,
+   "why": "dog"
+  },
+  {
+   "t": 134.97,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S109"
+  },
+  {
+   "t": 135.66,
+   "kind": "vinylstop",
+   "db": -4,
+   "why": "stare"
+  },
+  {
+   "t": 136.42,
+   "kind": "cricket",
+   "db": -2,
+   "why": "silence"
+  },
+  {
+   "t": 137.41,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S111"
+  },
+  {
+   "t": 138.32,
+   "kind": "laugh",
+   "db": 0,
+   "why": "town laughs"
+  },
+  {
+   "t": 138.72,
+   "kind": "laugh",
+   "db": -2,
+   "why": "more laughs"
+  },
+  {
+   "t": 138.95,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S112"
+  },
+  {
+   "t": 138.98,
+   "kind": "airhorn",
+   "db": -6,
+   "why": "laugh punch"
+  },
+  {
+   "t": 139.48,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to peak"
+  },
+  {
+   "t": 139.71,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S113"
+  },
+  {
+   "t": 140.73,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S114"
+  },
+  {
+   "t": 140.76,
+   "kind": "whoosh",
+   "db": -10,
+   "why": "looks down"
+  },
+  {
+   "t": 142.77,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S115"
+  },
+  {
+   "t": 142.8,
+   "kind": "chime",
+   "db": -6,
+   "why": "smile"
+  },
+  {
+   "t": 143.71,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S116"
+  },
+  {
+   "t": 145.21,
+   "kind": "swish",
+   "db": -1,
+   "why": "cut S117"
+  },
+  {
+   "t": 145.22,
+   "kind": "pop",
+   "db": -4,
+   "why": "cut transient"
+  },
+  {
+   "t": 145.62,
+   "kind": "ding",
+   "db": -2,
+   "why": "final ding"
+  },
+  {
+   "t": 145.92,
+   "kind": "sparkle",
+   "db": -6,
+   "why": "ending sparkle"
+  }
+ ]
+}

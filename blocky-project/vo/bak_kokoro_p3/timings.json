@@ -1,0 +1,618 @@
+{
+ "source": {
+  "audio": "vo\\voice_cut.wav",
+  "script": "vo\\script_excited.txt",
+  "model": "small",
+  "duration": 24.74
+ },
+ "turns": [
+  {
+   "turn": 1,
+   "text": "In this world, flowers grow wherever you step! But only when you're happy.",
+   "words": [
+    {
+     "w": "In",
+     "t": 0.0,
+     "end": 0.06
+    },
+    {
+     "w": "this",
+     "t": 0.06,
+     "end": 0.18
+    },
+    {
+     "w": "world,",
+     "t": 0.18,
+     "end": 0.44
+    },
+    {
+     "w": "flowers",
+     "t": 0.5,
+     "end": 0.76
+    },
+    {
+     "w": "grow",
+     "t": 0.76,
+     "end": 1.06
+    },
+    {
+     "w": "wherever",
+     "t": 1.06,
+     "end": 1.28
+    },
+    {
+     "w": "you",
+     "t": 1.28,
+     "end": 1.44
+    },
+    {
+     "w": "step!",
+     "t": 1.44,
+     "end": 1.66
+    },
+    {
+     "w": "But",
+     "t": 1.86,
+     "end": 1.92
+    },
+    {
+     "w": "only",
+     "t": 1.92,
+     "end": 2.14
+    },
+    {
+     "w": "when",
+     "t": 2.14,
+     "end": 2.3
+    },
+    {
+     "w": "you're",
+     "t": 2.3,
+     "end": 2.4
+    },
+    {
+     "w": "happy.",
+     "t": 2.4,
+     "end": 2.62
+    }
+   ]
+  },
+  {
+   "turn": 2,
+   "text": "So I'm basically the town gardener!",
+   "words": [
+    {
+     "w": "So",
+     "t": 2.88,
+     "end": 2.92
+    },
+    {
+     "w": "I'm",
+     "t": 2.92,
+     "end": 3.06
+    },
+    {
+     "w": "basically",
+     "t": 3.06,
+     "end": 3.36
+    },
+    {
+     "w": "the",
+     "t": 3.36,
+     "end": 3.58
+    },
+    {
+     "w": "town",
+     "t": 3.58,
+     "end": 3.82
+    },
+    {
+     "w": "gardener!",
+     "t": 3.82,
+     "end": 4.28
+    }
+   ]
+  },
+  {
+   "turn": 3,
+   "text": "Ice cream for breakfast? Daisies!",
+   "words": [
+    {
+     "w": "Ice",
+     "t": 4.44,
+     "end": 4.515
+    },
+    {
+     "w": "cream",
+     "t": 4.515,
+     "end": 4.64
+    },
+    {
+     "w": "for",
+     "t": 4.64,
+     "end": 4.88
+    },
+    {
+     "w": "breakfast?",
+     "t": 4.88,
+     "end": 5.14
+    },
+    {
+     "w": "Daisies!",
+     "t": 5.38,
+     "end": 5.82
+    }
+   ]
+  },
+  {
+   "turn": 4,
+   "text": "Skipping to school? Roses!",
+   "words": [
+    {
+     "w": "Skipping",
+     "t": 5.96,
+     "end": 6.12
+    },
+    {
+     "w": "to",
+     "t": 6.12,
+     "end": 6.3
+    },
+    {
+     "w": "school?",
+     "t": 6.3,
+     "end": 6.56
+    },
+    {
+     "w": "Roses!",
+     "t": 6.72,
+     "end": 6.98
+    }
+   ]
+  },
+  {
+   "turn": 5,
+   "text": "But my neighbour Juno has never grown a single flower.",
+   "words": [
+    {
+     "w": "But",
+     "t": 7.32,
+     "end": 7.38
+    },
+    {
+     "w": "my",
+     "t": 7.38,
+     "end": 7.5
+    },
+    {
+     "w": "neighbour",
+     "t": 7.5,
+     "end": 7.66
+    },
+    {
+     "w": "Juno",
+     "t": 7.66,
+     "end": 8.06
+    },
+    {
+     "w": "has",
+     "t": 8.06,
+     "end": 8.3
+    },
+    {
+     "w": "never",
+     "t": 8.3,
+     "end": 8.48
+    },
+    {
+     "w": "grown",
+     "t": 8.48,
+     "end": 8.72
+    },
+    {
+     "w": "a",
+     "t": 8.72,
+     "end": 8.9
+    },
+    {
+     "w": "single",
+     "t": 8.9,
+     "end": 9.1
+    },
+    {
+     "w": "flower.",
+     "t": 9.1,
+     "end": 9.44
+    }
+   ]
+  },
+  {
+   "turn": 6,
+   "text": "Her path is just grey.",
+   "words": [
+    {
+     "w": "Her",
+     "t": 9.66,
+     "end": 9.74
+    },
+    {
+     "w": "path",
+     "t": 9.74,
+     "end": 9.98
+    },
+    {
+     "w": "is",
+     "t": 9.98,
+     "end": 10.1
+    },
+    {
+     "w": "just",
+     "t": 10.1,
+     "end": 10.24
+    },
+    {
+     "w": "grey.",
+     "t": 10.24,
+     "end": 10.48
+    }
+   ]
+  },
+  {
+   "turn": 7,
+   "text": "Today I bought the biggest cone in the shop! Three scoops! And I was so happy, the whole street turned pink!",
+   "words": [
+    {
+     "w": "Today",
+     "t": 10.72,
+     "end": 10.86
+    },
+    {
+     "w": "I",
+     "t": 10.86,
+     "end": 11.02
+    },
+    {
+     "w": "bought",
+     "t": 11.02,
+     "end": 11.16
+    },
+    {
+     "w": "the",
+     "t": 11.16,
+     "end": 11.28
+    },
+    {
+     "w": "biggest",
+     "t": 11.28,
+     "end": 11.46
+    },
+    {
+     "w": "cone",
+     "t": 11.46,
+     "end": 11.7
+    },
+    {
+     "w": "in",
+     "t": 11.7,
+     "end": 11.82
+    },
+    {
+     "w": "the",
+     "t": 11.82,
+     "end": 11.88
+    },
+    {
+     "w": "shop!",
+     "t": 11.88,
+     "end": 12.08
+    },
+    {
+     "w": "Three",
+     "t": 12.26,
+     "end": 12.42
+    },
+    {
+     "w": "scoops!",
+     "t": 12.42,
+     "end": 12.76
+    },
+    {
+     "w": "And",
+     "t": 12.98,
+     "end": 13.1
+    },
+    {
+     "w": "I",
+     "t": 13.1,
+     "end": 13.18
+    },
+    {
+     "w": "was",
+     "t": 13.18,
+     "end": 13.26
+    },
+    {
+     "w": "so",
+     "t": 13.26,
+     "end": 13.38
+    },
+    {
+     "w": "happy,",
+     "t": 13.38,
+     "end": 13.62
+    },
+    {
+     "w": "the",
+     "t": 13.62,
+     "end": 13.78
+    },
+    {
+     "w": "whole",
+     "t": 13.78,
+     "end": 13.92
+    },
+    {
+     "w": "street",
+     "t": 13.92,
+     "end": 14.12
+    },
+    {
+     "w": "turned",
+     "t": 14.12,
+     "end": 14.38
+    },
+    {
+     "w": "pink!",
+     "t": 14.38,
+     "end": 14.62
+    }
+   ]
+  },
+  {
+   "turn": 8,
+   "text": "Then I tripped.",
+   "words": [
+    {
+     "w": "Then",
+     "t": 14.84,
+     "end": 14.96
+    },
+    {
+     "w": "I",
+     "t": 14.96,
+     "end": 15.08
+    },
+    {
+     "w": "tripped.",
+     "t": 15.08,
+     "end": 15.42
+    }
+   ]
+  },
+  {
+   "turn": 9,
+   "text": "My top scoop flew through the air, and landed right in Juno's empty cone!",
+   "words": [
+    {
+     "w": "My",
+     "t": 15.62,
+     "end": 15.7
+    },
+    {
+     "w": "top",
+     "t": 15.7,
+     "end": 15.86
+    },
+    {
+     "w": "scoop",
+     "t": 15.86,
+     "end": 16.08
+    },
+    {
+     "w": "flew",
+     "t": 16.08,
+     "end": 16.28
+    },
+    {
+     "w": "through",
+     "t": 16.28,
+     "end": 16.46
+    },
+    {
+     "w": "the",
+     "t": 16.46,
+     "end": 16.6
+    },
+    {
+     "w": "air,",
+     "t": 16.6,
+     "end": 16.8
+    },
+    {
+     "w": "and",
+     "t": 17.0,
+     "end": 17.08
+    },
+    {
+     "w": "landed",
+     "t": 17.08,
+     "end": 17.32
+    },
+    {
+     "w": "right",
+     "t": 17.32,
+     "end": 17.54
+    },
+    {
+     "w": "in",
+     "t": 17.54,
+     "end": 17.7
+    },
+    {
+     "w": "Juno's",
+     "t": 17.7,
+     "end": 18.12
+    },
+    {
+     "w": "empty",
+     "t": 18.12,
+     "end": 18.28
+    },
+    {
+     "w": "cone!",
+     "t": 18.28,
+     "end": 18.6
+    }
+   ]
+  },
+  {
+   "turn": 10,
+   "text": "She laughed! For the first time... ever!",
+   "words": [
+    {
+     "w": "She",
+     "t": 18.84,
+     "end": 18.9
+    },
+    {
+     "w": "laughed!",
+     "t": 18.9,
+     "end": 19.14
+    },
+    {
+     "w": "For",
+     "t": 19.14,
+     "end": 19.32
+    },
+    {
+     "w": "the",
+     "t": 19.32,
+     "end": 19.4
+    },
+    {
+     "w": "first",
+     "t": 19.4,
+     "end": 19.56
+    },
+    {
+     "w": "time...",
+     "t": 19.56,
+     "end": 19.86
+    },
+    {
+     "w": "ever!",
+     "t": 19.86,
+     "end": 20.3
+    }
+   ]
+  },
+  {
+   "turn": 11,
+   "text": "And under her feet, a sunflower popped up!",
+   "words": [
+    {
+     "w": "And",
+     "t": 20.56,
+     "end": 20.64
+    },
+    {
+     "w": "under",
+     "t": 20.64,
+     "end": 20.78
+    },
+    {
+     "w": "her",
+     "t": 20.78,
+     "end": 20.9
+    },
+    {
+     "w": "feet,",
+     "t": 20.9,
+     "end": 21.12
+    },
+    {
+     "w": "a",
+     "t": 21.12,
+     "end": 21.32
+    },
+    {
+     "w": "sunflower",
+     "t": 21.32,
+     "end": 21.64
+    },
+    {
+     "w": "popped",
+     "t": 21.64,
+     "end": 22.0
+    },
+    {
+     "w": "up!",
+     "t": 22.0,
+     "end": 22.18
+    }
+   ]
+  },
+  {
+   "turn": 12,
+   "text": "Mine went grey.",
+   "words": [
+    {
+     "w": "Mine",
+     "t": 22.36,
+     "end": 22.48
+    },
+    {
+     "w": "went",
+     "t": 22.48,
+     "end": 22.66
+    },
+    {
+     "w": "grey.",
+     "t": 22.66,
+     "end": 22.94
+    }
+   ]
+  },
+  {
+   "turn": 13,
+   "text": "But honestly? Best trade I ever made!",
+   "words": [
+    {
+     "w": "But",
+     "t": 23.16,
+     "end": 23.26
+    },
+    {
+     "w": "honestly?",
+     "t": 23.26,
+     "end": 23.56
+    },
+    {
+     "w": "Best",
+     "t": 23.78,
+     "end": 23.94
+    },
+    {
+     "w": "trade",
+     "t": 23.94,
+     "end": 24.2
+    },
+    {
+     "w": "I",
+     "t": 24.2,
+     "end": 24.36
+    },
+    {
+     "w": "ever",
+     "t": 24.36,
+     "end": 24.5
+    },
+    {
+     "w": "made!",
+     "t": 24.5,
+     "end": 24.72
+    }
+   ]
+  }
+ ]
+}

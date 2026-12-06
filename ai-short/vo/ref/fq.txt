@@ -1,0 +1,1 @@
+firequalizer=gain_entry='entry(200,0.89);entry(252,1.09);entry(317,1.66);entry(400,1.44);entry(504,0.85);entry(635,1.49);entry(800,1.86);entry(1008,1.70);entry(1270,0.20);entry(1600,-0.06);entry(2016,-0.52);entry(2540,-0.77);entry(3200,-0.04);entry(4032,1.17);entry(5080,1.46);entry(6400,0.82);entry(8063,1.52);entry(10159,3.15);entry(12800,3.95)'

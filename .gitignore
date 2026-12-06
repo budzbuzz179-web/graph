@@ -1,0 +1,43 @@
+# packages / environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.cache/
+
+# renders and finished videos
+out/
+FinishedVideos/
+build/
+dist/
+
+# media
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.psd
+*.exr
+*.glb
+*.gltf
+*.fbx
+*.zip
+
+# secrets / local settings
+.env
+.env.*
+*.key
+*.pem
+.claude/settings.local.json

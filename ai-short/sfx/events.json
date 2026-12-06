@@ -1,0 +1,1169 @@
+{
+ "duration": 137.62,
+ "places": [
+  {
+   "t": 0.0,
+   "place": "room"
+  },
+  {
+   "t": 27.14,
+   "place": "schoolyard"
+  },
+  {
+   "t": 37.94,
+   "place": "room"
+  },
+  {
+   "t": 47.38,
+   "place": "schoolyard"
+  }
+ ],
+ "events": [
+  {
+   "t": 0.3,
+   "kind": "blip",
+   "db": -14,
+   "why": "bots typing"
+  },
+  {
+   "t": 0.55,
+   "kind": "blip",
+   "db": -14,
+   "why": "bots typing"
+  },
+  {
+   "t": 0.8,
+   "kind": "blip",
+   "db": -14,
+   "why": "bots typing"
+  },
+  {
+   "t": 1.29,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S002"
+  },
+  {
+   "t": 1.5,
+   "kind": "blip",
+   "db": -14,
+   "why": "bots typing"
+  },
+  {
+   "t": 1.75,
+   "kind": "blip",
+   "db": -14,
+   "why": "bots typing"
+  },
+  {
+   "t": 2.38,
+   "kind": "boot",
+   "db": -6,
+   "why": "own AI"
+  },
+  {
+   "t": 3.3,
+   "kind": "blip",
+   "db": -14,
+   "why": "bots typing"
+  },
+  {
+   "t": 3.55,
+   "kind": "blip",
+   "db": -14,
+   "why": "bots typing"
+  },
+  {
+   "t": 3.65,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S004"
+  },
+  {
+   "t": 4.6,
+   "kind": "chime",
+   "db": -10,
+   "why": "perfect answer"
+  },
+  {
+   "t": 5.6,
+   "kind": "blip",
+   "db": -14,
+   "why": "bots typing"
+  },
+  {
+   "t": 5.75,
+   "kind": "blip",
+   "db": -14,
+   "why": "bots typing"
+  },
+  {
+   "t": 5.9,
+   "kind": "blip",
+   "db": -14,
+   "why": "bots typing"
+  },
+  {
+   "t": 6.05,
+   "kind": "blip",
+   "db": -14,
+   "why": "bots typing"
+  },
+  {
+   "t": 6.61,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S007"
+  },
+  {
+   "t": 7.04,
+   "kind": "sparkle",
+   "db": -8,
+   "why": "crush heart"
+  },
+  {
+   "t": 7.64,
+   "kind": "bling",
+   "db": -10,
+   "why": "perfect"
+  },
+  {
+   "t": 8.82,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to home"
+  },
+  {
+   "t": 9.2,
+   "kind": "servo",
+   "db": -12,
+   "why": "dad's bot"
+  },
+  {
+   "t": 10.27,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S010"
+  },
+  {
+   "t": 11.19,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S011"
+  },
+  {
+   "t": 12.0,
+   "kind": "bwomp",
+   "db": -8,
+   "why": "sorry"
+  },
+  {
+   "t": 12.76,
+   "kind": "scratch",
+   "db": -10,
+   "why": "mom unimpressed"
+  },
+  {
+   "t": 13.27,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S013"
+  },
+  {
+   "t": 13.88,
+   "kind": "popper",
+   "db": -8,
+   "why": "party"
+  },
+  {
+   "t": 14.47,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S014"
+  },
+  {
+   "t": 14.72,
+   "kind": "rip",
+   "db": -4,
+   "why": "box opens"
+  },
+  {
+   "t": 14.97,
+   "kind": "pop",
+   "db": -4,
+   "why": "lid pops"
+  },
+  {
+   "t": 15.66,
+   "kind": "bwomp",
+   "db": -6,
+   "why": "cheapest"
+  },
+  {
+   "t": 17.16,
+   "kind": "bonk",
+   "db": -6,
+   "why": "dented"
+  },
+  {
+   "t": 18.06,
+   "kind": "glitch",
+   "db": -10,
+   "why": "eye blinks funny"
+  },
+  {
+   "t": 18.89,
+   "kind": "boing",
+   "db": -6,
+   "why": "hops to shoulder"
+  },
+  {
+   "t": 19.16,
+   "kind": "boot",
+   "db": -6,
+   "why": "Pebble boots"
+  },
+  {
+   "t": 19.38,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to class"
+  },
+  {
+   "t": 20.12,
+   "kind": "glitch",
+   "db": -4,
+   "why": "glitched"
+  },
+  {
+   "t": 20.71,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S020"
+  },
+  {
+   "t": 21.7,
+   "kind": "chime",
+   "db": -10,
+   "why": "perfect thing"
+  },
+  {
+   "t": 22.49,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S021"
+  },
+  {
+   "t": 23.5,
+   "kind": "glitch",
+   "db": -8,
+   "why": "thinking"
+  },
+  {
+   "t": 24.01,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S023"
+  },
+  {
+   "t": 24.86,
+   "kind": "servo",
+   "db": -10,
+   "why": "Pebble winds up"
+  },
+  {
+   "t": 25.95,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S026"
+  },
+  {
+   "t": 26.82,
+   "kind": "scratch",
+   "db": -2,
+   "why": "record scratch"
+  },
+  {
+   "t": 26.88,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to gym"
+  },
+  {
+   "t": 27.17,
+   "kind": "laugh",
+   "db": -10,
+   "why": "class giggles"
+  },
+  {
+   "t": 27.28,
+   "kind": "boing",
+   "db": -8,
+   "why": "ball bounce"
+  },
+  {
+   "t": 28.1,
+   "kind": "glitch",
+   "db": -8,
+   "why": "Pebble screams"
+  },
+  {
+   "t": 28.79,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S030"
+  },
+  {
+   "t": 29.97,
+   "kind": "swish",
+   "db": -2,
+   "why": "throw"
+  },
+  {
+   "t": 30.26,
+   "kind": "bonk",
+   "db": 0,
+   "why": "ball hits face"
+  },
+  {
+   "t": 30.74,
+   "kind": "thud",
+   "db": -2,
+   "why": "falls flat"
+  },
+  {
+   "t": 31.32,
+   "kind": "laugh",
+   "db": -4,
+   "why": "everybody laughs"
+  },
+  {
+   "t": 32.15,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S034"
+  },
+  {
+   "t": 33.94,
+   "kind": "bling",
+   "db": -4,
+   "why": "gold AI"
+  },
+  {
+   "t": 34.74,
+   "kind": "swish",
+   "db": -10,
+   "why": "sunglasses"
+  },
+  {
+   "t": 35.57,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S037"
+  },
+  {
+   "t": 36.89,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S038"
+  },
+  {
+   "t": 37.68,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to hall"
+  },
+  {
+   "t": 37.68,
+   "kind": "airhorn",
+   "db": -8,
+   "why": "roast"
+  },
+  {
+   "t": 38.28,
+   "kind": "laugh",
+   "db": -10,
+   "why": "giggles"
+  },
+  {
+   "t": 38.86,
+   "kind": "sparkle",
+   "db": -10,
+   "why": "Nia"
+  },
+  {
+   "t": 39.88,
+   "kind": "doorbell",
+   "db": -14,
+   "why": "hallway bell"
+  },
+  {
+   "t": 40.5,
+   "kind": "chime",
+   "db": -10,
+   "why": "best friends"
+  },
+  {
+   "t": 41.11,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S042"
+  },
+  {
+   "t": 41.6,
+   "kind": "boot",
+   "db": -10,
+   "why": "her AI boots"
+  },
+  {
+   "t": 42.4,
+   "kind": "sparkle",
+   "db": -6,
+   "why": "fanciest AI"
+  },
+  {
+   "t": 43.83,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S044"
+  },
+  {
+   "t": 44.52,
+   "kind": "chime",
+   "db": -10,
+   "why": "asking"
+  },
+  {
+   "t": 45.33,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S045"
+  },
+  {
+   "t": 46.39,
+   "kind": "doorbell",
+   "db": -10,
+   "why": "ask 1"
+  },
+  {
+   "t": 46.88,
+   "kind": "bwomp",
+   "db": -6,
+   "why": "busy 1"
+  },
+  {
+   "t": 47.12,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to yard"
+  },
+  {
+   "t": 47.23,
+   "kind": "doorbell",
+   "db": -10,
+   "why": "ask 2"
+  },
+  {
+   "t": 47.78,
+   "kind": "bwomp",
+   "db": -6,
+   "why": "busy 2"
+  },
+  {
+   "t": 48.15,
+   "kind": "doorbell",
+   "db": -10,
+   "why": "ask 3"
+  },
+  {
+   "t": 49.28,
+   "kind": "bwomp",
+   "db": -6,
+   "why": "busy 3"
+  },
+  {
+   "t": 49.54,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "to gym"
+  },
+  {
+   "t": 50.9,
+   "kind": "fanfare",
+   "db": -10,
+   "why": "the vote"
+  },
+  {
+   "t": 51.45,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S051"
+  },
+  {
+   "t": 52.81,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S053"
+  },
+  {
+   "t": 53.8,
+   "kind": "kaching",
+   "db": -4,
+   "why": "free pizza"
+  },
+  {
+   "t": 54.59,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S055"
+  },
+  {
+   "t": 55.22,
+   "kind": "whoosh",
+   "db": -4,
+   "why": "water slide"
+  },
+  {
+   "t": 55.74,
+   "kind": "splash",
+   "db": -4,
+   "why": "splash"
+  },
+  {
+   "t": 56.15,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S056"
+  },
+  {
+   "t": 56.36,
+   "kind": "ooh",
+   "db": -6,
+   "why": "people cried"
+  },
+  {
+   "t": 56.93,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S057"
+  },
+  {
+   "t": 57.52,
+   "kind": "thud",
+   "db": -2,
+   "why": "teacher passes out"
+  },
+  {
+   "t": 57.99,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S058"
+  },
+  {
+   "t": 58.52,
+   "kind": "stab",
+   "db": -8,
+   "why": "my turn"
+  },
+  {
+   "t": 59.05,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S059"
+  },
+  {
+   "t": 60.36,
+   "kind": "chime",
+   "db": -8,
+   "why": "signed up"
+  },
+  {
+   "t": 61.13,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S061"
+  },
+  {
+   "t": 62.18,
+   "kind": "glitch",
+   "db": -10,
+   "why": "Pebble talks"
+  },
+  {
+   "t": 63.55,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S064"
+  },
+  {
+   "t": 64.62,
+   "kind": "heartbeat",
+   "db": -6,
+   "why": "miss my friend"
+  },
+  {
+   "t": 64.82,
+   "kind": "cricket",
+   "db": -6,
+   "why": "crickets"
+  },
+  {
+   "t": 65.67,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S067"
+  },
+  {
+   "t": 66.77,
+   "kind": "airhorn",
+   "db": -2,
+   "why": "L"
+  },
+  {
+   "t": 67.27,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S068"
+  },
+  {
+   "t": 67.9,
+   "kind": "laugh",
+   "db": -2,
+   "why": "whole school laughs"
+  },
+  {
+   "t": 68.67,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S069"
+  },
+  {
+   "t": 69.64,
+   "kind": "heartbeat",
+   "db": -8,
+   "why": "Nia stares"
+  },
+  {
+   "t": 70.14,
+   "kind": "sneeze",
+   "db": 0,
+   "why": "ah-ah-CHOO"
+  },
+  {
+   "t": 71.43,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S072"
+  },
+  {
+   "t": 72.06,
+   "kind": "sparkle",
+   "db": -4,
+   "why": "blue spark"
+  },
+  {
+   "t": 72.82,
+   "kind": "zap",
+   "db": 2,
+   "why": "ZAP"
+  },
+  {
+   "t": 73.38,
+   "kind": "ping",
+   "db": -4,
+   "why": "ricochet"
+  },
+  {
+   "t": 73.42,
+   "kind": "ping",
+   "db": -4,
+   "why": "ricochet"
+  },
+  {
+   "t": 73.88,
+   "kind": "ping",
+   "db": -4,
+   "why": "ricochet"
+  },
+  {
+   "t": 74.58,
+   "kind": "zap",
+   "db": -4,
+   "why": "hits Goldie"
+  },
+  {
+   "t": 75.28,
+   "kind": "zap",
+   "db": -6,
+   "why": "hits Lumi"
+  },
+  {
+   "t": 75.43,
+   "kind": "ping",
+   "db": -10,
+   "why": "hits every AI"
+  },
+  {
+   "t": 75.55,
+   "kind": "ping",
+   "db": -10,
+   "why": "hits every AI"
+  },
+  {
+   "t": 75.67,
+   "kind": "ping",
+   "db": -10,
+   "why": "hits every AI"
+  },
+  {
+   "t": 75.79,
+   "kind": "ping",
+   "db": -10,
+   "why": "hits every AI"
+  },
+  {
+   "t": 75.91,
+   "kind": "ping",
+   "db": -10,
+   "why": "hits every AI"
+  },
+  {
+   "t": 76.35,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S077"
+  },
+  {
+   "t": 77.1,
+   "kind": "glitch",
+   "db": -2,
+   "why": "ALL glitched"
+  },
+  {
+   "t": 77.72,
+   "kind": "glitch",
+   "db": -8,
+   "why": "glitch chatter"
+  },
+  {
+   "t": 78.53,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S079"
+  },
+  {
+   "t": 79.86,
+   "kind": "glitch",
+   "db": -8,
+   "why": "glitch chatter"
+  },
+  {
+   "t": 80.37,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S081"
+  },
+  {
+   "t": 81.06,
+   "kind": "stab",
+   "db": -6,
+   "why": "confession 1"
+  },
+  {
+   "t": 81.63,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S082"
+  },
+  {
+   "t": 82.76,
+   "kind": "gasp",
+   "db": -6,
+   "why": "gasp"
+  },
+  {
+   "t": 83.76,
+   "kind": "stab",
+   "db": -6,
+   "why": "confession 2"
+  },
+  {
+   "t": 84.43,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S085"
+  },
+  {
+   "t": 85.21,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S086"
+  },
+  {
+   "t": 86.0,
+   "kind": "ooh",
+   "db": -6,
+   "why": "ewww"
+  },
+  {
+   "t": 86.98,
+   "kind": "stab",
+   "db": -6,
+   "why": "confession 3"
+  },
+  {
+   "t": 87.69,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S088"
+  },
+  {
+   "t": 88.58,
+   "kind": "scratch",
+   "db": -6,
+   "why": "cupcakes"
+  },
+  {
+   "t": 89.05,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S089"
+  },
+  {
+   "t": 90.1,
+   "kind": "boing",
+   "db": -4,
+   "why": "Goldie stands"
+  },
+  {
+   "t": 90.8,
+   "kind": "swish",
+   "db": -2,
+   "why": "sunglasses off"
+  },
+  {
+   "t": 91.18,
+   "kind": "bling",
+   "db": -6,
+   "why": "sunglasses fly"
+  },
+  {
+   "t": 91.77,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S092"
+  },
+  {
+   "t": 92.94,
+   "kind": "boing",
+   "db": -10,
+   "why": "teddy icon"
+  },
+  {
+   "t": 94.54,
+   "kind": "vinylstop",
+   "db": -2,
+   "why": "Mister Snuggles"
+  },
+  {
+   "t": 95.48,
+   "kind": "gasp",
+   "db": 0,
+   "why": "whole gym gasps"
+  },
+  {
+   "t": 95.53,
+   "kind": "stab",
+   "db": -4,
+   "why": "dramatic chord"
+  },
+  {
+   "t": 96.29,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S096"
+  },
+  {
+   "t": 97.3,
+   "kind": "glitch",
+   "db": -6,
+   "why": "Lumi flashing"
+  },
+  {
+   "t": 97.91,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S097"
+  },
+  {
+   "t": 99.19,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S098"
+  },
+  {
+   "t": 99.54,
+   "kind": "chime",
+   "db": -6,
+   "why": "she said yes"
+  },
+  {
+   "t": 100.96,
+   "kind": "glitch",
+   "db": -10,
+   "why": "I changed it"
+  },
+  {
+   "t": 101.69,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S100"
+  },
+  {
+   "t": 102.68,
+   "kind": "bwomp",
+   "db": -8,
+   "why": "busy kids look cool"
+  },
+  {
+   "t": 104.83,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S102"
+  },
+  {
+   "t": 105.32,
+   "kind": "heartbeat",
+   "db": -4,
+   "why": "missed you too"
+  },
+  {
+   "t": 105.62,
+   "kind": "sparkle",
+   "db": -6,
+   "why": "aww"
+  },
+  {
+   "t": 106.5,
+   "kind": "laugh",
+   "db": -8,
+   "why": "turn to laugh"
+  },
+  {
+   "t": 107.27,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S104"
+  },
+  {
+   "t": 108.26,
+   "kind": "bwomp",
+   "db": -12,
+   "why": "please"
+  },
+  {
+   "t": 109.05,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S106"
+  },
+  {
+   "t": 110.25,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S107"
+  },
+  {
+   "t": 110.9,
+   "kind": "creak",
+   "db": -4,
+   "why": "chair"
+  },
+  {
+   "t": 111.2,
+   "kind": "boing",
+   "db": -6,
+   "why": "jumps up"
+  },
+  {
+   "t": 112.87,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S109"
+  },
+  {
+   "t": 113.9,
+   "kind": "airhorn",
+   "db": -6,
+   "why": "Captain Fluffy Pants"
+  },
+  {
+   "t": 114.47,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S110"
+  },
+  {
+   "t": 115.98,
+   "kind": "pop",
+   "db": -4,
+   "why": "Steve"
+  },
+  {
+   "t": 118.04,
+   "kind": "pop",
+   "db": -2,
+   "why": "Gerald"
+  },
+  {
+   "t": 118.79,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S112"
+  },
+  {
+   "t": 119.58,
+   "kind": "cheer",
+   "db": -2,
+   "why": "whole school"
+  },
+  {
+   "t": 119.78,
+   "kind": "popper",
+   "db": -2,
+   "why": "confetti"
+  },
+  {
+   "t": 121.27,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S114"
+  },
+  {
+   "t": 122.3,
+   "kind": "snort",
+   "db": 0,
+   "why": "SNORT"
+  },
+  {
+   "t": 123.09,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S116"
+  },
+  {
+   "t": 123.8,
+   "kind": "laugh",
+   "db": -4,
+   "why": "laugh at the snort"
+  },
+  {
+   "t": 124.27,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S117"
+  },
+  {
+   "t": 125.33,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S118"
+  },
+  {
+   "t": 126.35,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S119"
+  },
+  {
+   "t": 126.6,
+   "kind": "fanfare",
+   "db": -2,
+   "why": "Pebble won"
+  },
+  {
+   "t": 126.7,
+   "kind": "popper",
+   "db": -6,
+   "why": "confetti"
+  },
+  {
+   "t": 127.23,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S120"
+  },
+  {
+   "t": 128.54,
+   "kind": "cheer",
+   "db": -6,
+   "why": "president"
+  },
+  {
+   "t": 129.19,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S121"
+  },
+  {
+   "t": 129.5,
+   "kind": "boot",
+   "db": -6,
+   "why": "first rule"
+  },
+  {
+   "t": 130.0,
+   "kind": "glitch",
+   "db": -8,
+   "why": "all glitched"
+  },
+  {
+   "t": 131.78,
+   "kind": "chime",
+   "db": -4,
+   "why": "forever"
+  },
+  {
+   "t": 132.51,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S124"
+  },
+  {
+   "t": 133.7,
+   "kind": "laugh",
+   "db": -12,
+   "why": "everyone honest"
+  },
+  {
+   "t": 134.15,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S125"
+  },
+  {
+   "t": 134.94,
+   "kind": "glitch",
+   "db": -10,
+   "why": "Pebble talks"
+  },
+  {
+   "t": 135.39,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S126"
+  },
+  {
+   "t": 136.17,
+   "kind": "swish",
+   "db": -4,
+   "why": "cut S127"
+  },
+  {
+   "t": 137.02,
+   "kind": "trombone",
+   "db": -2,
+   "why": "sad trombone"
+  }
+ ]
+}

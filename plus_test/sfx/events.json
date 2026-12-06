@@ -1,0 +1,299 @@
+{
+ "duration": 10,
+ "places": [
+  {
+   "t": 0,
+   "place": "suburb"
+  }
+ ],
+ "events": [
+  {
+   "t": 0.12,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 46"
+  },
+  {
+   "t": 0.22,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 48"
+  },
+  {
+   "t": 0.33,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 45"
+  },
+  {
+   "t": 0.56,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 52"
+  },
+  {
+   "t": 0.66,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 54"
+  },
+  {
+   "t": 0.77,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 51"
+  },
+  {
+   "t": 1,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 58"
+  },
+  {
+   "t": 1.1,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 60"
+  },
+  {
+   "t": 1.14,
+   "kind": "whoosh",
+   "db": -5,
+   "why": "cut S2"
+  },
+  {
+   "t": 1.21,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 57"
+  },
+  {
+   "t": 1.44,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 64"
+  },
+  {
+   "t": 1.59,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 62"
+  },
+  {
+   "t": 1.88,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 69"
+  },
+  {
+   "t": 2.03,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 67"
+  },
+  {
+   "t": 2.32,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 74"
+  },
+  {
+   "t": 2.47,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 72"
+  },
+  {
+   "t": 2.76,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 79"
+  },
+  {
+   "t": 2.91,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 77"
+  },
+  {
+   "t": 2.94,
+   "kind": "whoosh",
+   "db": -5,
+   "why": "cut S3"
+  },
+  {
+   "t": 3.2,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 84"
+  },
+  {
+   "t": 3.35,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 82"
+  },
+  {
+   "t": 3.42,
+   "kind": "step",
+   "db": 0,
+   "why": "toe hits the rock"
+  },
+  {
+   "t": 3.48,
+   "kind": "swish",
+   "db": -2,
+   "why": "arms fling"
+  },
+  {
+   "t": 3.68,
+   "kind": "boing",
+   "db": -6,
+   "why": "the scoop flies off"
+  },
+  {
+   "t": 4.04,
+   "kind": "whoosh",
+   "db": -5,
+   "why": "cut S4"
+  },
+  {
+   "t": 4.1,
+   "kind": "thud",
+   "db": 0,
+   "why": "belly-flop"
+  },
+  {
+   "t": 4.14,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 200"
+  },
+  {
+   "t": 4.24,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 202"
+  },
+  {
+   "t": 4.34,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 204"
+  },
+  {
+   "t": 4.69,
+   "kind": "whoosh",
+   "db": -5,
+   "why": "cut S5"
+  },
+  {
+   "t": 5.78,
+   "kind": "pop",
+   "db": 0,
+   "why": "scoop lands in her cone"
+  },
+  {
+   "t": 5.84,
+   "kind": "sparkle",
+   "db": -4,
+   "why": "her flowers bloom"
+  },
+  {
+   "t": 5.848,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 116"
+  },
+  {
+   "t": 5.928,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 101"
+  },
+  {
+   "t": 6.003,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 121"
+  },
+  {
+   "t": 6.088,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 103"
+  },
+  {
+   "t": 6.54,
+   "kind": "whoosh",
+   "db": -5,
+   "why": "cut S6"
+  },
+  {
+   "t": 6.8,
+   "kind": "boing",
+   "db": -10,
+   "why": "his shock"
+  },
+  {
+   "t": 7.19,
+   "kind": "whoosh",
+   "db": -5,
+   "why": "cut S6b"
+  },
+  {
+   "t": 8.04,
+   "kind": "whoosh",
+   "db": -5,
+   "why": "cut S7"
+  },
+  {
+   "t": 8.94,
+   "kind": "whoosh",
+   "db": -5,
+   "why": "cut S7b"
+  },
+  {
+   "t": 9.1,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 150"
+  },
+  {
+   "t": 9.22,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 151"
+  },
+  {
+   "t": 9.3,
+   "kind": "chime",
+   "db": -8,
+   "why": "he looks up at her"
+  },
+  {
+   "t": 9.34,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 152"
+  },
+  {
+   "t": 9.46,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 153"
+  },
+  {
+   "t": 9.58,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 154"
+  },
+  {
+   "t": 9.7,
+   "kind": "pop",
+   "db": -15,
+   "why": "flower 155"
+  }
+ ]
+}
